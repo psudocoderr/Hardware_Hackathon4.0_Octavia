@@ -2,6 +2,8 @@
 
 **PCB Cupid Hardware Hackathon 4.0 · KCT Coimbatore** (Track: Retrofit and Revive, Predictive Maintenance for Industrial Machinery)
 
+This project was made for the PCB Cupid Hardware Hackathon 4.0 (16th–19th December 2026), where our team won 8th prize out of 85+ participating teams.
+
 Octavia is a compact retrofit module for industrial motors and shop-floor machinery, such as CNC spindles, pumps, conveyors and PCB production equipment. It also fits any other rotating equipment. It tracks the machine's vibration and magnetic-field signature, and an ML model classifies that signature to spot faults like bearing wear, poor lubrication or misalignment, then warns before they turn into breakdowns. We tested it on fans.
 
 ## Reason for making this
