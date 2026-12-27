@@ -184,9 +184,6 @@ flowchart LR
 
 ### Telemetry Viewer
 
-<!-- TODO (team): save a screenshot as docs/gallery/telemetry-viewer.png and uncomment the next line -->
-<!-- ![Telemetry Viewer dashboard](docs/gallery/telemetry-viewer.png) -->
-
 Live dashboard in [Telemetry Viewer](https://github.com/farrellf/TelemetryViewer), streaming Octavia's CSV at 10 Hz. Each chart shows the last 100 samples (10 s):
 
 | Chart | Datasets |
@@ -202,6 +199,16 @@ To reproduce it, open Telemetry Viewer and import the layout that matches how th
 - `hh_telemetry_viewer_udp_layout.txt` for WiFi, over UDP port 8080.
 
 Both files are in `firmware/HH_Predictive_Maintenance_v5/`.
+
+| USB serial: board mostly at rest | WiFi UDP: continuous vibration |
+|---|---|
+| ![Telemetry Viewer over USB serial](docs/gallery/tv-serial.png) | ![Telemetry Viewer over UDP](docs/gallery/tv-udp.png) |
+
+| WiFi UDP: custom layout without the temperature chart | Early prototype: LDR and current channels, since removed |
+|---|---|
+| ![Telemetry Viewer over UDP without the temperature chart](docs/gallery/tv-udp-no-temp.png) | ![Early prototype dashboard with LDR and current charts](docs/gallery/tv-early-serial.png) |
+
+Temperature reads a flat 0 in the first two screenshots, and heading does in the early prototype one. Those are not real measurements: the firmware sends 0 for a sensor that has no valid reading.
 
 ## Team video
 
